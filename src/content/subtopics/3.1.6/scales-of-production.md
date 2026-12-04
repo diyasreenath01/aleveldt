@@ -64,3 +64,17 @@
 <div class="study-card"><h4>reduced flexibility</h4></div>
 <div class="study-card"><h4>possible loss of specialist expertise</h4>
 <p><strong>Example:</strong> Vertical integration is commonly seen in manufacturers that produce their own components rather than outsourcing, allowing greater control over quality and supply.</p></div></div></section>
+
+
+
+## Choosing a production scale: furniture example
+
+**One-off:** a cabinet fitted to an unusual room suits flexible tooling and skilled adjustment. Low dedicated-tooling costs avoid investing in equipment for a single item, but design and labour cost per unit are high.
+
+**Batch:** a limited range of desks can share a drilling jig or CNC setup. Repeated work reduces unit time, while changeovers allow different sizes or finishes. Setup time and unsold stock still have to be controlled.
+
+**Mass/line:** standardised flat-pack panels and fittings can justify automated cutting, drilling and packing. High demand spreads setup costs across many units, but a design error or fall in demand can create costly rejects or surplus stock.
+
+**Continuous production** runs a process for long periods with little interruption, for example extruding a standard polymer profile. It is suitable for sustained demand but less flexible when frequent changes or shutdowns are needed. It differs from assembling individual furniture units on a mass-production line.
+
+**Key distinction:** production scale describes quantity and organisation; CNC describes how equipment is controlled. CNC can be appropriate for a one-off complex part as well as a repeated batch. A prototype's method therefore need not be the final production method.

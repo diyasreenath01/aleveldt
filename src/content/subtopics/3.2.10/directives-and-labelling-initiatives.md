@@ -95,3 +95,25 @@ The important point is to understand **what each label or directive does and how
 <style>
 .label-grid{display:grid;gap:14px;margin:18px 0 26px}.label-note{display:flex;align-items:center;gap:22px;background:#fff;border:1px solid #e7d8ed;border-radius:14px;padding:18px 22px;margin:16px 0}.label-note img{width:112px!important;height:100px!important;max-width:112px!important;max-height:100px!important;object-fit:contain!important;margin:0!important;border-radius:8px}.label-note p{margin:0;flex:1}.label-symbol{width:112px;min-width:112px;height:100px;display:flex;align-items:center;justify-content:center;border-radius:8px;background:#fbf8fd;color:#2d6539;font-size:72px;line-height:1}.label-symbol.efficiency{font-size:58px;color:#5b3480}.energy-scale{width:112px;min-width:112px;display:grid;gap:2px}.energy-scale span{display:block;padding:2px 8px;border-radius:3px;font-weight:800;font-size:14px;background:#f2eef4}.energy-scale span:nth-child(1){width:52%}.energy-scale span:nth-child(2){width:60%}.energy-scale span:nth-child(3){width:68%}.energy-scale span:nth-child(4){width:76%}.energy-scale span:nth-child(5){width:84%}.energy-scale span:nth-child(6){width:92%}.energy-scale span:nth-child(7){width:100%}@media(max-width:650px){.label-note{align-items:flex-start;gap:14px;padding:15px}.label-note img,.label-symbol,.energy-scale{width:82px!important;min-width:82px!important;max-width:82px!important}.label-note img,.label-symbol{height:76px!important;max-height:76px!important}.label-symbol{font-size:52px}.label-symbol.efficiency{font-size:42px}}
 </style>
+
+
+## Battery Directive: what to explain in an exam
+
+AQA uses the term **Battery Directive**. The essential design principles are limiting hazardous substances, separate collection and recycling, appropriate marking and accessible battery removal. Producers have responsibilities for funding collection and treatment; this is different from expecting consumers simply to put batteries in ordinary waste.
+
+- **Materials:** specify compliant cells and avoid restricted hazardous substances; do not assume every battery chemistry has the same impact.
+- **Construction:** provide safe access and removable connections where appropriate, rather than permanently trapping the battery. Removal instructions support replacement and separate treatment; safety-critical exceptions and the intended market's rules matter.
+- **Information:** the crossed-out wheeled-bin symbol indicates separate collection; relevant chemistry and capacity markings provide further information.
+- **Evaluation:** a replaceable rechargeable pack can extend a product's useful life, but only if replacements remain available and it survives enough charging cycles. Charging energy, raw-material extraction and actual collection/recycling must also be considered.
+
+**Application:** a cordless product with an accessible battery compartment and replaceable pack can remain useful after the original battery degrades. This may require more space, seals or fixings, so balance compactness and water resistance against maintenance and end-of-life recovery.
+
+**Current context:** the original EU Batteries Directive 2006/66/EC has been replaced by Regulation (EU) 2023/1542, with transitional provisions and staged requirements. Great Britain has its own batteries and waste-batteries regulations. Retain AQA's terminology for the syllabus while recognising that current legal requirements depend on the market and date; a directive and a voluntary eco-label are different things.
+
+Sources: [GOV.UK: battery design and labelling](https://www.gov.uk/guidance/batteries), [waste-battery responsibilities](https://www.gov.uk/guidance/regulations-batteries-and-waste-batteries) and [EU batteries legislation](https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng).
+
+### Applying eco-labels to product choices
+
+For a timber bookcase, **FSC** addresses forest-based sourcing, while a polymer code on its fittings identifies a material for sorting. Neither guarantees that the assembled bookcase will be collected or recycled. For an electrical appliance, compare energy labels within the relevant product category and consider annual energy consumption as well as the rating; an efficient but larger appliance can still consume more energy overall.
+
+The energy scale shown above illustrates the rating order; it is not a reproduction of an official label. Recognise the genuine scheme marks as well as understanding their meaning. Choose the label that supports a **specific, verifiable claim**, and evaluate manufacture, durability, repair and disposal separately rather than treating a logo as proof of complete sustainability.

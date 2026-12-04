@@ -23,3 +23,14 @@ A **tolerance** is the permitted variation from a specified dimension. Tight tol
 ### CAD/CAM and CNC
 
 CAD allows geometry and dimensions to be defined precisely, while CAM/CNC can reproduce programmed operations consistently. This does not remove the need for checking: an incorrect datum, tool setting, drawing or program can reproduce the same error across a whole batch.
+
+
+### Formers and patterns
+
+A **former** provides a shape around which material is formed, such as timber veneers clamped around a curved former while adhesive cures. Its accuracy controls the finished curve, although spring-back and material variation still need checking.
+
+A **pattern** is a model used to create a mould cavity, for example in sand casting. It may need allowances for shrinkage, machining and withdrawal (draft), so it is not always identical in size to the finished component. A pattern creates the cavity; it does not guide a cutting tool like a drilling jig.
+
+**Choosing the aid:** use a template to repeat a panel outline, a jig to guide repeated holes, a fixture to locate and hold a part, a former to establish a bend, and a casting pattern to form a mould cavity. CAD defines nominal geometry, but manufacturing accuracy still depends on correct datums, machine setup and inspection.
+
+See [wood forming and routing](/notes/3.1.4/wood-processes/), [casting and milling](/notes/3.1.4/metal-processes/) and [industrial QC](/notes/3.2.9/quality-control-qc/).

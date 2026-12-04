@@ -197,3 +197,24 @@ Modern designers therefore have to balance affordability, fashion, consumer dema
 For **3.2.3 Socio-economic influences**, AQA requires students to explain how socio-economic change shapes product design and manufacture. The named areas are **post-WW1 Bauhaus and furniture for mass production**, **WW2 rationing and Utility products**, and in **contemporary times, fashion and demand for mass-produced furniture and decorative design**. The post-war consumer-culture examples above help explain the wider transition into contemporary mass consumption, while the earlier sections on Bauhaus and Utility design cover the other named specification contexts.
 
 In an exam response, connect the context to an actual design consequence rather than simply describing the historical event: explain how changes in income, lifestyles, technology, materials, fashion or manufacturing altered what designers made and how products were produced.
+
+
+## Distinguishing Bauhaus, wartime Utility and later flat-pack furniture
+
+- **After WW1 — Bauhaus (founded 1919):** functional forms, reduced ornament and industrial materials supported the ambition to design furniture for repeatable manufacture. Bent tubular steel could replace bulky carved timber structures. This was a design ambition: not every Bauhaus object was inexpensive or mass-produced.
+- **During WW2 — Utility furniture:** shortages and rationing encouraged controlled material use, standard designs and durable construction. The **CC41 mark** identified goods meeting the government Utility Scheme's requirements; it was used on furniture as well as clothing. Simple forms reduced unnecessary material and decorative labour, helping scarce resources meet essential needs. Restricted choice was a limitation for consumers.
+- **Post-war and contemporary furniture:** standardised components, improved production and efficient distribution helped meet demand for affordable furniture. Modernist ideas influenced the wider emphasis on function and efficient manufacture, but **Bauhaus, CC41 and flat-pack are not the same scheme or period**.
+
+Utility furniture existed **during** the war as well as afterwards. Flat-pack furniture was not invented by WW2 or by IKEA: IKEA popularised a business model combining compact packs, customer assembly and low-cost distribution. LÖVET appeared in IKEA's 1956 catalogue, but IKEA already offered self-assembly tables in 1953.
+
+### Flat-pack and modular are different
+
+**Flat-pack/knock-down furniture** is supplied as separate parts for assembly, usually using fittings such as cam-and-dowel connectors, bolts and screws. **Modular furniture** uses compatible standard units that can be combined, rearranged or expanded. A product can be both, but a flat-packed table need not be modular and an assembled modular sofa need not be flat-packed.
+
+**Flat-pack advantages:** compact packs reduce storage volume; more units can share a delivery load; customer assembly can reduce factory assembly labour and retail price. **Limitations:** incorrect assembly or missing fittings can prevent use; weak joints or repeated dismantling can damage board edges; instructions and protective packaging add design requirements. These are design risks, not inevitable faults in every flat-pack product.
+
+**Modular evaluation:** replaceable units can extend life and adapt to changing homes, but only if connections remain compatible and spare modules are available. Standard dimensions can also restrict individual layouts.
+
+**Manufacturing link:** sheet panels can be nested and CNC-routed, with accurately located holes for interchangeable fittings. Check panel thickness, hole positions, edge quality and trial assembly before dispatch. See [wood processes](/notes/3.1.4/wood-processes/) and [QC](/notes/3.2.9/quality-control-qc/).
+
+Sources: [Museum of the Home: CC41 furniture](https://collections.museumofthehome.org.uk/object4439), [IKEA Museum: flatpacks](https://ikeamuseum.com/en/explore/the-story-of-ikea/flatpacks/) and [LÖVET](https://ikeamuseum.com/en/explore/product-stories/lovet-coffee-table-1956/).

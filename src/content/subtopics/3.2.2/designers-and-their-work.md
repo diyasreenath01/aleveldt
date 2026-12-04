@@ -455,3 +455,14 @@ The *T3* uses a compact rectangular body, circular tuning control and regular sp
 **Good design is environmentally friendly.** Design should conserve resources and minimise environmental damage throughout the product's life.
 
 **Good design is as little design as possible.** Designers should concentrate on essential features and remove unnecessary elements.
+
+
+## Applying Calvert's work to a design judgement
+
+The **Transport typeface**, developed with Jock Kinneir, uses clear letterforms and carefully controlled spacing. Combined with consistent sign layouts, this helps drivers distinguish information quickly at a distance. **Pictograms** reduce dependence on reading lengthy text, while standardised shapes and colours help communicate the category of message before every detail is read.
+
+The children-crossing sign demonstrates simplified silhouettes and inclusive representation: Calvert replaced the older image of a boy in a school cap leading a girl with a girl leading a younger boy. This made the image less tied to one school uniform or social group.
+
+**Evaluation:** judge the system by legibility, recognition time and safety, not decorative originality. Symbols still need to be learned; excessive information, poor positioning or insufficient contrast can undermine an otherwise effective design. Calvert is a strong example of functional, user-centred information design; she should not be described as a Bauhaus designer simply because her work prioritises function.
+
+[Design Museum: Kinneir and Calvert](https://designmuseum.org/designers/jock-kinneir-and-margaret-calvert)
