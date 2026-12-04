@@ -35,20 +35,17 @@ const jsonLd = JSON.stringify([path === '/' ? websiteSchema : webpageSchema, bre
   });
 </script><script is:inline>
   document.querySelectorAll('.prose').forEach(prose => {
-    if (prose.classList.contains('revision-notes')) return;
-    if (!prose.querySelector(':scope > .note-panel')) {
       [...prose.children].filter(node => node.tagName === 'H2').forEach(heading => {
         const panel = document.createElement('section');
         panel.className = 'note-panel';
         prose.insertBefore(panel, heading);
         let node = heading;
-        while (node && (node === heading || node.tagName !== 'H2')) {
+        while (node && (node === heading || (node.tagName !== 'H2' && !node.classList.contains('note-panel')))) {
           const next = node.nextElementSibling;
           panel.appendChild(node);
           node = next;
         }
       });
-    }
     prose.querySelectorAll(':scope > .note-panel').forEach(panel => {
       const heading = panel.querySelector(':scope > h2');
       if (!heading) return;
