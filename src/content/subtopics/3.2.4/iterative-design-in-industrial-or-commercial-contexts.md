@@ -37,6 +37,18 @@ Iteration does not necessarily end when a product first reaches the market. User
 
 ### Cyclic and linear approaches
 
-A cyclic process is well suited to commercial development because teams can repeatedly refine a product as evidence becomes available. The class material also distinguishes this from **bespoke design and manufacture**, which may use a more linear process with a definite start and end and greater concentration on the individual client's requirements and high standards of manufacture.
+A cyclic process is well suited to commercial development because teams can repeatedly refine a product as evidence becomes available. **Bespoke design and manufacture** focuses on an individual client's requirements and agreed delivery, often with a clearly defined project start and end. Its stages may be planned sequentially, but client feedback and prototype testing can still lead to iteration.
 
 The most important feature of commercial iteration is that each modification has a reason: evidence from users, testing, specialists, manufacture or the market should explain why the next version is different.
+
+## Commercial example: developing a cordless drill casing
+
+1. **User trials:** users report pressure points and difficulty reaching the trigger. The team changes the grip profile and tests a full-size ergonomic model.
+2. **Engineering review:** the wider grip affects battery and switch positions. Engineers check clearance, balance, ventilation and electrical safety rather than accepting the shape on appearance alone.
+3. **Manufacturing trial:** production specialists identify a moulding undercut and an unnecessarily thick wall. The designer revises geometry, ribs and part splits so the casing can be moulded and assembled consistently.
+4. **Commercial review:** the added features are costed against the target selling price and expected production quantity. A benefit that users do not value may not justify new tooling.
+5. **Validation:** a representative prototype is tested again for grip, function, temperature and durability. Approved drawings and CAD revisions are controlled so suppliers make the correct version.
+
+This is an illustrative industrial decision sequence. Teams can work concurrently, but must coordinate changes: altering one component can invalidate earlier tests or another team's drawings. Iteration reduces the risk of expensive late changes; unlimited iteration also delays launch, so agreed acceptance criteria and review points are needed.
+
+Bespoke work can also iterate. A definite delivery date or one-off quantity does not mean a designer never returns to research or modifies a prototype.

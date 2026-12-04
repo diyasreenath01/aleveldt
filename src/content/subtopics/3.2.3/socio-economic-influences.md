@@ -54,7 +54,7 @@ Polypropylene provided flexibility and comfort without separate expensive uphols
 
 ### Case study: IKEA and knock-down furniture
 
-The **Lövet table (1956)** is associated in these notes with IKEA draughtsman Gillis Lundgren and the development of flat-pack furniture. Removing the legs allowed the product to be transported flat and assembled by the consumer using knock-down fittings.
+The **Lövet table (1956)** is associated with IKEA draughtsman Gillis Lundgren and the development of flat-pack furniture. Removing the legs allowed the product to be transported flat and assembled by the consumer using knock-down fittings.
 
 Flat packing reduces the volume required for warehousing and transport, allows more units to fit into a lorry and makes it possible for customers to take products home in ordinary cars. Lower logistics and storage overheads can therefore contribute to lower retail prices.
 

@@ -35,6 +35,7 @@ const jsonLd = JSON.stringify([path === '/' ? websiteSchema : webpageSchema, bre
   });
 </script><script is:inline>
   document.querySelectorAll('.prose').forEach(prose => {
+    if (prose.classList.contains('revision-notes')) return;
     if (!prose.querySelector(':scope > .note-panel')) {
       [...prose.children].filter(node => node.tagName === 'H2').forEach(heading => {
         const panel = document.createElement('section');

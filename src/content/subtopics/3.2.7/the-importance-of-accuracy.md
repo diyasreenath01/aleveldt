@@ -16,3 +16,11 @@ Tighter tolerances may be required for interchangeable, mating or moving parts, 
 - **CNC equipment** follows programmed movements to manufacture repeated parts consistently.
 
 Jigs, fixtures and templates are particularly valuable in batch and mass production because an uncontrolled error could otherwise be repeated across many products.
+
+## Accuracy, precision and repeatability
+
+**Accuracy** is closeness to the required value; **precision** concerns how closely repeated measurements agree; **repeatability** is the ability to obtain similar results under the same conditions. A machine can repeat the wrong dimension very consistently if its datum or tool offset is incorrect.
+
+For a nominal 20.00 mm part, repeated results close to 20.30 mm may be consistent but outside a ±0.10 mm tolerance. Check actual readings against the limits rather than assuming consistency proves conformance.
+
+Correct fit depends on the relationship between mating parts. Unnecessarily tight tolerances increase machining and inspection costs; excessive variation can cause looseness, jamming or failed assembly. Specify the accuracy the function requires.

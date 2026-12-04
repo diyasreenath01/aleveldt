@@ -13,3 +13,9 @@ Manufacturers can check materials, components and finished products at planned s
 A **go/no-go gauge** provides a rapid pass/fail check of whether a component lies within dimensional limits. **Vernier calipers and micrometers** provide precise measurements, while scanning or probe-based equipment can compare manufactured geometry with required dimensions.
 
 Testing therefore provides evidence for correction and refinement, helping reduce human error, waste, rework and inconsistent products.
+
+## From a failed check to a corrected process
+
+If holes in several panels are consistently misplaced, check the CAD drawing, datum and jig position. If the hole size gradually increases, investigate cutter wear or movement rather than repeatedly altering the drawing. Record when the fault began, isolate affected stock, correct the cause and approve a new first component before restarting.
+
+Testing **detects** an error; action on the result removes or reduces its cause. Checking only the finished product can waste the material, energy and labour already invested. Checks earlier in the process prevent a fault becoming embedded in an assembly, but inspection frequency must reflect the risk and production volume.

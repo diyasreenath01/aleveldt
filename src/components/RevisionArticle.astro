@@ -1,0 +1,63 @@
+---
+// Keep the authored notes in order. Only add reading navigation and table wrappers.
+let html = await Astro.slots.render('default');
+const outline = [];
+const used = new Set();
+const plain = value => value.replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&(?:nbsp|#160);/g, ' ').replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').trim();
+html = html.replace(/<h([234])([^>]*)>([\s\S]*?)<\/h\1>/gi, (_, level, attributes, body) => {
+  const label = plain(body);
+  const existing = attributes.match(/\bid=["']([^"']+)["']/i);
+  let id = existing?.[1] || label.toLowerCase().replace(/&/g, 'and').replace(/[^\p{L}\p{N}\s-]/gu, '').trim().replace(/\s+/g, '-');
+  const base = id || 'section';
+  let suffix = 2;
+  while (used.has(id)) id = `${base}-${suffix++}`;
+  used.add(id);
+  if (level === '2') outline.push({ id, label });
+  const attrs = attributes.replace(/\s*id=["'][^"']*["']/i, '');
+  return `<h${level}${attrs} id="${id}">${body}</h${level}>`;
+});
+// Repair authored fragment links when Markdown's slugger retained repeated hyphens.
+html = html.replace(/href="#([^"]+)"/g, (attribute, fragment) => {
+  if (used.has(fragment)) return attribute;
+  const match = [...used].find(id => id.replace(/-+/g, '-') === fragment.replace(/-+/g, '-'));
+  return match ? `href="#${match}"` : attribute;
+});
+html = html.replace(/<table\b([^>]*)>/gi, '<div class="revision-table" tabindex="0" role="region" aria-label="Scrollable comparison table"><table$1>').replace(/<\/table>/gi, '</table></div>');
+---
+<div class="prose revision-notes">
+  {outline.length > 1 && <details class="revision-contents"><summary>On this page</summary><nav aria-label="On this page"><ul>{outline.map(item => <li><a href={`#${item.id}`}>{item.label}</a></li>)}</ul></nav></details>}
+  <div class="revision-body" set:html={html} />
+</div>
+<style is:global>
+/* This reading layout is scoped to reviewed revision pages; the site shell stays intact. */
+.app .workspace .prose.revision-notes{font-size:1.125rem;line-height:1.75;color:#433a4c;max-width:88ch;margin-inline:auto;overflow-wrap:break-word}
+.app .workspace .prose.revision-notes .revision-body{min-width:0}
+.app .workspace .prose.revision-notes :is(.note-panel,.study-card,.note-intro,.note-grid,.note-group-title,.note-panel-head,.process-card){display:block;background:none;border:0;border-radius:0;box-shadow:none;padding:0;margin:0;overflow:visible;width:auto;font-size:inherit}
+.app .workspace .prose.revision-notes :is(h2,h3,h4){font-family:Manrope,sans-serif;letter-spacing:-.025em;line-height:1.35;background:none;border:0;border-radius:0;box-shadow:none;padding:0;scroll-margin-top:1.5rem;color:#42215f}
+.app .workspace .prose.revision-notes h2{font-size:1.75rem;margin:2.6rem 0 1rem;padding-bottom:.65rem;border-bottom:2px solid #e9dcf0}
+.app .workspace .prose.revision-notes h3{font-size:1.35rem;margin:1.7rem 0 .65rem}
+.app .workspace .prose.revision-notes h4{font-size:1.1rem;margin:1.2rem 0 .5rem}
+.app .workspace .prose.revision-notes :is(p,h3+p,.study-card p,.note-panel-head p){font-size:inherit;line-height:1.75;background:none;border:0;border-radius:0;box-shadow:none;padding:0;margin:0 0 1rem}
+.app .workspace .prose.revision-notes .study-card h4~p{padding-left:0}
+.app .workspace .prose.revision-notes .study-card h4~p::before,.app .workspace .prose.revision-notes .note-panel-head h2::after{content:none}
+.app .workspace .prose.revision-notes strong{font-weight:750;color:#5c2e7b}
+.app .workspace .prose.revision-notes :is(ul,ol){padding-left:1.5rem;margin:.6rem 0 1.2rem}
+.app .workspace .prose.revision-notes li{margin:.45rem 0;padding-left:.2rem}
+.app .workspace .prose.revision-notes a{color:#673991;text-decoration:underline;text-underline-offset:.2em}
+.app .workspace .prose.revision-notes hr{border:0;border-top:1px solid #eadfec;margin:2rem 0}
+.app .workspace .prose.revision-notes .revision-contents{background:#f8f2fb;border:1px solid #e6d6ee;border-radius:10px;padding:1rem 1.25rem;margin:0 0 2rem;font-size:1rem}
+.revision-contents summary{cursor:pointer;font-weight:750;color:#542b79}
+.revision-contents ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:.2rem 1.5rem}
+.app .workspace .prose.revision-notes .revision-table,.app .workspace .prose.revision-notes .table-wrap{display:block;max-width:100%;overflow-x:auto;margin:1.3rem 0;border:1px solid #e6d9eb;border-radius:8px}
+.app .workspace .prose.revision-notes .table-wrap .revision-table{border:0;margin:0}
+.app .workspace .prose.revision-notes table{width:100%;min-width:0;border-collapse:collapse;font-size:1rem;line-height:1.55}
+.app .workspace .prose.revision-notes :is(th,td){padding:.9rem;min-width:9rem;vertical-align:top;border:1px solid #e7ddea}
+.app .workspace .prose.revision-notes th{background:#492269;color:#fff;font-weight:700;text-align:left}
+.app .workspace .prose.revision-notes td{background:#fff}
+.app .workspace .prose.revision-notes :is(blockquote,.exam-tip){margin:1.5rem 0;padding:1rem 1.25rem;border:0;border-left:3px solid #a878c4;background:#f9f5fc;border-radius:0 8px 8px 0}
+.app .workspace .prose.revision-notes figure{max-width:100%;margin:1.7rem auto}
+.app .workspace .prose.revision-notes figcaption{font-size:.9rem;line-height:1.5;color:#71627b}
+.app .workspace .prose.revision-notes img{max-width:100%;height:auto}
+@media(max-width:650px){.app .workspace .prose.revision-notes{font-size:1rem}.app .workspace .prose.revision-notes h2{font-size:1.5rem;margin-top:2rem}.app .workspace .prose.revision-notes h3{font-size:1.2rem}.app .workspace .prose.revision-notes :is(th,td){padding:.7rem;min-width:8rem}.app .workspace .prose.revision-notes .label-note{flex-wrap:wrap}.app .workspace .prose.revision-notes .label-note p{flex-basis:100%}}
+@media print{.sidebar,.topbar,.footer,.test-box,.revision-contents,.related,.spec{display:none!important}.app{display:block!important}.subpage,.material{padding:0!important;border:0!important;background:white!important}.app .workspace .prose.revision-notes{font-size:11pt;max-width:none}.app .workspace .prose.revision-notes :is(h2,h3,h4){break-after:avoid}.app .workspace .prose.revision-notes table{font-size:9pt}.app .workspace .prose.revision-notes .revision-table{overflow:visible}}
+</style>

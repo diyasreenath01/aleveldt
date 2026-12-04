@@ -26,3 +26,9 @@ A Kitemark should not be treated as proof that a product is perfect or environme
 Using recognised standards can improve product quality, consistency and customer confidence and may make it easier to enter markets where recognised evidence of conformity is valued.
 
 However, certification and maintaining controlled systems can require **testing, documentation, audits, staff training, time and money**. These costs may be worthwhile where safety, reliability and consumer confidence are important, but they can increase the cost of bringing a product to market.
+
+## Standards, law and certification are different
+
+A standard is generally a voluntary agreed specification or method, although legislation or a contract may require compliance with it or use it as evidence. Identify the standard relevant to the particular product; there is no single British Standard that proves every aspect of every design.
+
+The **Kitemark** is a certification mark, not the name of a law or a guarantee of zero defects. For example, specifying a tested safety component can support a design decision, but the assembled product and its intended use still need assessment.

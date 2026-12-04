@@ -19,3 +19,11 @@ For **one-off production**, flexible tools and processes with low setup costs ar
 The decision should consider the whole manufacturing situation rather than one advantage. **Injection moulding**, for example, can be fast and economical for very large quantities but requires expensive tooling, so it would usually be unsuitable for a single prototype. **3D printing** requires little dedicated tooling and can make complex one-off forms, but may be slower per component and less economical for large production runs.
 
 Other factors such as **labour and skill, production speed, material waste, tooling requirements and available machinery** can change which process is most appropriate. The cheapest process is not necessarily the best if it cannot achieve the required accuracy, finish or production rate.
+
+## Making a justified selection
+
+Compare realistic alternatives for the **same product and quantity**. Consider both fixed costs (tooling, programming and setup) and variable costs (material, labour, machine time, finishing and inspection). A faster cycle does not guarantee lower total cost if tooling is expensive or rejects are frequent.
+
+For example, CNC milling can suit a low-volume aluminium bracket because there is no dedicated casting die and the design can change digitally. At much higher demand, a near-net-shape casting followed by machining only critical surfaces may reduce material removal and cycle time. The decision still depends on achievable strength, tolerances, finish and tooling investment.
+
+In an answer, name the product feature that makes the process suitable, explain the consequence, then weigh its main limitation against the alternative. Avoid listing generic benefits of a process without connecting them to the design.

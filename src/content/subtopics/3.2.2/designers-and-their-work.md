@@ -21,7 +21,7 @@ Ordered by the earliest example of each designer’s work covered in these notes
 - [Dieter Rams — Braun — 1956 · Braun SK4](#dieter-rams-braun)
 - [Margaret Calvert — 1957–67 · British road signs](#margaret-calvert-graphic-information-design)
 - [Ettore Sottsass — 1969 · Valentine Typewriter](#ettore-sottsass-memphis-postmodernism)
-- [Philippe Starck — 1990 · Juicy Salif](#philippe-starck-contemprary)
+- [Philippe Starck — 1990 · Juicy Salif](#philippe-starck-contemporary)
 - [James Dyson — 1993 · DC01](#james-dyson)
 
 ---
@@ -58,8 +58,6 @@ Morris became one of the leading figures of the Arts and Crafts movement. His wo
 
 ---
 
----
-
 ## Walter Gropius — Bauhaus
 
 ### Background and context
@@ -89,8 +87,6 @@ The Bauhaus building at Dessau uses large areas of glass, steel and concrete wit
 ### Specific work — Fagus Factory, 1911–13
 
 Gropius designed the Fagus Factory with Adolf Meyer. The building uses extensive glass and a clean geometric structure with reduced traditional decoration. It was an important early example of the ideas that later developed into Modernist architecture.
-
----
 
 ---
 
@@ -126,8 +122,6 @@ Brandt's Kandem lighting designs used metal and glass with simple geometric form
 
 ---
 
----
-
 ## Marcel Breuer — Bauhaus / Modernism
 
 ### Background and context
@@ -144,7 +138,7 @@ Breuer's furniture is geometric, linear and minimalist, with exposed structures 
 
 ### Influences
 
-Breuer was influenced by Bauhaus, industrial manufacturing and modern engineering. Your course material specifically links his thinking to lightweight tubular structures used in aircraft such as the Fokker F.VII.
+Breuer was influenced by Bauhaus, industrial manufacturing and modern engineering. Lightweight tubular structures in transport illustrate the industrial construction that influenced Modernist furniture.
 
 ### Why iconic
 
@@ -157,8 +151,6 @@ The *Wassily Chair* uses bent tubular steel with stretched leather or fabric pan
 ### Specific work — Cesca Chair / B32, 1928
 
 The *Cesca Chair* combines tubular steel with cane and timber elements. Its cantilever structure removes the need for conventional rear legs. The chair demonstrates how the strength and flexibility of tubular steel allowed designers to create completely new furniture structures.
-
----
 
 ---
 
@@ -194,8 +186,6 @@ The *E-1027 Adjustable Table* uses chrome-plated tubular steel and a circular gl
 
 ---
 
----
-
 ## Charles and Ray Eames
 
 ### Background and context
@@ -220,13 +210,11 @@ The Eameses helped pioneer the use of moulded materials in furniture and combine
 
 ### Specific work — Eames Lounge Chair & Ottoman
 
-The *Eames Lounge Chair and Ottoman* uses moulded plywood shells with leather upholstery and metal components. Its curved shells support the human body and create an ergonomic and comfortable form. It demonstrates how modern manufacturing technology could be combined with comfort and visual quality. Your practice slides specifically connect its materials and construction with technological development and its shape with the Eameses' ergonomic philosophy.
+The *Eames Lounge Chair and Ottoman* uses moulded plywood shells with leather upholstery and metal components. Its curved shells support the human body and create an ergonomic and comfortable form. It demonstrates how modern manufacturing technology could be combined with comfort and visual quality. Its materials and construction connect technological development with the Eameses' ergonomic philosophy.
 
 ### Specific work — DSR Chair
 
 The *DSR Chair* combines a moulded shell seat with a lightweight metal rod base. Moulding allows the seat to have complex ergonomic curves while still being repeatedly produced using industrial methods. It demonstrates the Eames philosophy of combining function, comfort, modern technology and wider production.
-
----
 
 ---
 
@@ -262,8 +250,6 @@ The *T3* has a simple rectangular body, regular speaker grid, large circular tun
 
 ---
 
----
-
 ## Margaret Calvert — Graphic / Information Design
 
 ### Background and context
@@ -276,7 +262,7 @@ Calvert prioritised communication, clarity and safety over decoration. Signs had
 
 ### Style
 
-Her work is clear, uncluttered and highly legible. It uses simple pictograms, high contrast, standardised layouts, recognisable silhouettes and clear typography. Your slides specifically describe Kinneir and Calvert's signs as clear, uncluttered and easy to read while travelling towards them at speed.
+Her work is clear, uncluttered and highly legible. It uses simple pictograms, high contrast, standardised layouts, recognisable silhouettes and clear typography. The signs were designed to be read as drivers approached at speed.
 
 ### Influences
 
@@ -296,13 +282,23 @@ The sign uses simplified human figures with minimal unnecessary detail. The clea
 
 ---
 
+### Applying Calvert's work to a design judgement
+
+The **Transport typeface**, developed with Jock Kinneir, uses clear letterforms and carefully controlled spacing. Combined with consistent sign layouts, this helps drivers distinguish information quickly at a distance. **Pictograms** reduce dependence on reading lengthy text, while standardised shapes and colours help communicate the category of message before every detail is read.
+
+The children-crossing sign demonstrates simplified silhouettes and inclusive representation: Calvert replaced the older image of a boy in a school cap leading a girl with a girl leading a younger boy. This made the image less tied to one school uniform or social group.
+
+**Evaluation:** judge the system by legibility, recognition time and safety, not decorative originality. Symbols still need to be learned; excessive information, poor positioning or insufficient contrast can undermine an otherwise effective design. Calvert is a strong example of functional, user-centred information design; she should not be described as a Bauhaus designer simply because her work prioritises function.
+
+[Design Museum: Kinneir and Calvert](https://designmuseum.org/designers/jock-kinneir-and-margaret-calvert)
+
 ---
 
 ## Ettore Sottsass — Memphis / Postmodernism
 
 ### Background and context
 
-Sottsass became a major figure in Postmodern and Memphis design. Postmodernism challenged conventional and Modernist ideas about how products should look. Your slides identify humour and personality, retro influences and deconstruction as important characteristics of Postmodern design.
+Sottsass became a major figure in Postmodern and Memphis design. Postmodernism challenged conventional and Modernist ideas about how products should look. Humour and personality, retro influences and deconstruction are characteristics of Postmodern design.
 
 ### Philosophy
 
@@ -330,9 +326,7 @@ The *Valentine Typewriter*, designed with Perry King, is a bright-red portable t
 
 ---
 
----
-
-## Philippe Starck — Contemprary
+## Philippe Starck — Contemporary
 
 ### Background and context
 
@@ -364,8 +358,6 @@ The *Ghost Chair* uses transparent plastic/polycarbonate to reinterpret a tradit
 
 ---
 
----
-
 ## James Dyson
 
 ### Background and context
@@ -374,7 +366,7 @@ Dyson developed products at a time when consumers increasingly expected domestic
 
 ### Philosophy
 
-Dyson's philosophy is described in your material as **“fixing problems that others ignore.”** His approach is strongly based on iterative engineering, where a problem is identified, prototypes are developed and tested, failures are analysed and the product is repeatedly improved.
+Dyson's problem-solving philosophy can be summarised as **“fixing problems that others ignore.”** His approach is strongly based on iterative engineering, where a problem is identified, prototypes are developed and tested, failures are analysed and the product is repeatedly improved.
 
 ### Style
 
@@ -395,8 +387,6 @@ The *DC01* uses patented cyclone technology rather than relying on a conventiona
 ### Specific work — Air Multiplier
 
 The *Air Multiplier* has a distinctive circular form without conventional visible fan blades. Its unusual appearance immediately communicates technological innovation and makes it recognisable as a Dyson product.
-
----
 
 ---
 
@@ -432,8 +422,6 @@ The *T3* uses a compact rectangular body, circular tuning control and regular sp
 
 ---
 
----
-
 ## Dieter Rams’ Ten Principles of Good Design
 
 **Good design is innovative.** Good design should make meaningful use of new technologies and developments rather than adding innovation without purpose.
@@ -455,14 +443,3 @@ The *T3* uses a compact rectangular body, circular tuning control and regular sp
 **Good design is environmentally friendly.** Design should conserve resources and minimise environmental damage throughout the product's life.
 
 **Good design is as little design as possible.** Designers should concentrate on essential features and remove unnecessary elements.
-
-
-## Applying Calvert's work to a design judgement
-
-The **Transport typeface**, developed with Jock Kinneir, uses clear letterforms and carefully controlled spacing. Combined with consistent sign layouts, this helps drivers distinguish information quickly at a distance. **Pictograms** reduce dependence on reading lengthy text, while standardised shapes and colours help communicate the category of message before every detail is read.
-
-The children-crossing sign demonstrates simplified silhouettes and inclusive representation: Calvert replaced the older image of a boy in a school cap leading a girl with a girl leading a younger boy. This made the image less tied to one school uniform or social group.
-
-**Evaluation:** judge the system by legibility, recognition time and safety, not decorative originality. Symbols still need to be learned; excessive information, poor positioning or insufficient contrast can undermine an otherwise effective design. Calvert is a strong example of functional, user-centred information design; she should not be described as a Bauhaus designer simply because her work prioritises function.
-
-[Design Museum: Kinneir and Calvert](https://designmuseum.org/designers/jock-kinneir-and-margaret-calvert)

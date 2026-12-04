@@ -29,3 +29,11 @@ CPA helps identify where time is most critical and where activities can run in p
 **Scrum** organises collaborative work into short periods called **sprints**. The team agrees work to complete, reviews progress regularly and uses feedback to adjust later work. This can help a design team respond quickly to changing requirements or problems.
 
 Scrum is flexible, whereas CPA is useful when task order and dependencies need to be planned clearly. The most appropriate approach depends on the type of project and how predictable the work is.
+
+## Using a plan to make decisions
+
+If tooling manufacture takes five days and assembly cannot start until the tooling is available, that dependency must appear in the schedule. Packaging artwork could proceed concurrently if it does not depend on unresolved dimensions. A delay on the critical path threatens completion; a non-critical task may have **float**, the time it can move without delaying the project under the current plan. There can be more than one critical path.
+
+Recheck the plan after a design change, supplier delay or failed prototype test. A shorter schedule is not realistic if it omits curing, cooling, inspection or safe setup time.
+
+In Scrum, prioritised work is held in a **product backlog**. A sprint has a goal; the team inspects progress, reviews the result and adapts subsequent work. A review checks the product outcome, while a retrospective considers how the team can improve its working process. For physical products, tooling and procurement lead times still need coordination.

@@ -23,3 +23,11 @@ A **coordinate measuring machine (CMM)** records points on a component and compa
 In production, **sampling** means checking selected products rather than every feature on every item. This saves time, but samples must be taken often enough to detect process problems. Critical dimensions or safety-related features may need more extensive checking.
 
 The required method therefore depends on the **material, feature, tolerance, production quantity and consequence of an error**.
+
+## Selecting and using measuring equipment
+
+Use a rule and square for general lengths and perpendicular lines; callipers for internal, external and depth dimensions; and a suitable micrometer for small thicknesses or diameters needing finer measurement. Mark timber with an appropriate pencil, knife or gauge; a scriber can mark metal where surface damage is acceptable. Avoid marking a finished surface unnecessarily.
+
+Check zero and calibration, clean the contact surfaces and align the instrument correctly. Excessive measuring force, burrs, temperature differences or reading a scale at an angle can distort results. **Resolution** is the smallest displayed increment; more decimal places do not guarantee a more accurate reading.
+
+Mark from the same datum, allow for saw kerf or cutter width and remove waste from the correct side of the line. Inspect after machining: an accurate mark does not prove the cut followed it.

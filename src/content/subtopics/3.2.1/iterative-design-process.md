@@ -43,3 +43,9 @@ A proposal is gradually refined through sketches, models, testing and feedback. 
 Evaluation is not only a final check. Designers should continually compare ideas and prototypes with the specification and with evidence from users and testing. A successful iteration explains **what was learned, what changed and why the change improves the design**.
 
 The cycle continues until the proposal meets the relevant user needs, specification requirements and manufacturing constraints as effectively as possible.
+
+## Turning evidence into a justified change
+
+A useful iteration records **test → finding → reason → modification → retest**. For example, users wearing gloves repeatedly miss a small switch on a cordless tool. Observation suggests insufficient target size rather than a motor fault. Enlarge and reposition the switch, then repeat the same task with comparable users and gloves. Check accidental activation as well as task completion: improving access must not create a safety problem.
+
+A change is justified when evidence shows an improvement against the specification. Do not assume every new version is better; retain successful features and explain trade-offs such as added size, cost or assembly complexity.

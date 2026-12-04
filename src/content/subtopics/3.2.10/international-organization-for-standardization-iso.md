@@ -31,3 +31,11 @@ Establishing and maintaining a certified system can require **training, document
 ### ISO and BSI
 
 A **British Standard** is a national standard published through BSI, whereas an **ISO standard** is developed internationally. The key point is not that one is automatically better than the other: the designer or manufacturer should use the standard that is **relevant to the product, process and market**.
+
+## Certification and practical use
+
+ISO develops standards; **independent certification bodies**, rather than ISO itself, assess organisations seeking certification. ISO 9001 concerns a quality-management system and does not certify that every individual product is fault-free.
+
+For a manufacturer using overseas suppliers, agreed specifications, controlled drawings, inspection records and traceability reduce misunderstandings and help investigate defects. A standard can support this consistency, but selecting the right material and checking actual components remain necessary.
+
+[ISO: how certification works](https://www.iso.org/certification.html)

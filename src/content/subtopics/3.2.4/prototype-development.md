@@ -31,3 +31,9 @@ The prototype should then be tested against its purpose. Results should lead to 
 ### Digital and rapid prototyping
 
 CAD models can be used for rapid prototyping and repeated design iterations. Virtual modelling such as FEA and CFD can predict behaviour before physical manufacture, but the result depends on suitable engineering assumptions and input data. Physical testing may still be needed to validate the design.
+
+## Validity of a prototype test
+
+Match the model to the question. A card enclosure can test layout and access; a full-size foam handle can test grip and reach; a working mechanism can test motion and forces. A near-production assembly is needed where the result depends on final materials, joints, surface finish or manufacturing variation.
+
+A reduced-scale model can communicate proportions but does not automatically reproduce full-size strength, stiffness, heat flow or user interaction. Record what the model can and cannot establish. Use the results to resolve the next uncertainty rather than presenting a realistic-looking model as proof that the whole product works.

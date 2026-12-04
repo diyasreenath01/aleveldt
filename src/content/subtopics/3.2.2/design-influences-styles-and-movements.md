@@ -106,7 +106,7 @@ Gropius's *Bauhaus Dessau*, Brandt's *MT49* and Breuer's *Wassily Chair*.
 
 ### Context
 
-Postmodernism developed as a reaction against conventional design and strict Modernist functionalism. Your course describes it as embracing complexity, contradiction and diversity and producing designs intended to provoke reactions.
+Postmodernism developed as a reaction against conventional design and strict Modernist functionalism. It embraced complexity, contradiction and diversity and producing designs intended to provoke reactions.
 
 ### Philosophy
 

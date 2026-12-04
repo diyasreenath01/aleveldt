@@ -25,3 +25,13 @@
 <li>Walkways should be kept clear and free from trip hazards.</li>
 <li>If a person becomes ill or injured or in the event of an accident, this should be reported to a supervisor or teacher.</li>
 </ul></div></section>
+
+## Choosing controls rather than relying only on PPE
+
+A **hazard** is something with the potential to cause harm; **risk** considers the likelihood and severity of that harm. Identify who could be affected, select controls, record the findings where required and review them when materials, equipment or working conditions change.
+
+Prioritise removing the hazard, substituting a safer material or process, and engineering controls such as guards and extraction. Training, procedures and appropriate PPE support those controls; PPE is the last line of defence. Wear the protection required for the task and risk assessment, rather than assuming the same PPE is suitable for every machine.
+
+For example, routing MDF requires secure workholding, guarding and effective dust extraction, with appropriate eye, hearing and respiratory protection where the assessment requires it. Loose clothing or gloves near rotating machinery can create entanglement hazards; follow the machine's trained procedure.
+
+[HSE: managing risk using PPE](https://www.hse.gov.uk/ppe/managing-risk-using-ppe.htm)

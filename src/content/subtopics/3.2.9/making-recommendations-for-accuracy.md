@@ -30,3 +30,10 @@ For high-volume manufacture, recommendations may include:
 - clearly specified tolerances and quality-control points.
 
 The most accurate method is not automatically the best choice. The required accuracy must be balanced against production speed, cost and the consequences of a component being outside tolerance.
+## Make the recommendation specific
+
+For repeated shelf-fitting holes, recommend a drilling jig located against the same panel edge; its guide bushes control hole position and reduce repeated marking-out errors. Check the first panel and monitor bush wear rather than assuming the jig remains accurate indefinitely.
+
+For a close-fitting metal shaft, recommend a suitable micrometer and a defined sampling interval; record readings against the tolerance limits so gradual tool wear can be detected. A go/no-go gauge is quicker for pass/fail checks, but numerical readings are more useful when diagnosing a trend.
+
+For a small batch of curved laminated chair backs, an accurate former and controlled clamping/cure time improve consistency. CNC investment is not automatically justified if a reusable former achieves the required result at lower cost.

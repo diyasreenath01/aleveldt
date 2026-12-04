@@ -23,3 +23,11 @@ A process suitable for a prototype or one-off product may be too slow or expensi
 - tighter process control
 - planned quality-control checks
 - changes to the product so it can be manufactured and assembled efficiently.
+
+## Linking a production plan to a flat-pack product
+
+For a batch of shelving units: inspect incoming board → cut/nest panels → machine edges and fitting holes from common datums → apply the required edge finish → inspect critical dimensions → trial-assemble → pack the correct panels, fittings and instructions. Placing checks before finishing and packing avoids adding value to unusable components.
+
+Moving to higher output may justify automated panel handling and drilling, but the design should still allow interchangeable parts, straightforward assembly and repair. A larger quantity alone does not justify a process that cannot meet the required geometry or quality.
+
+[Full comparison of production scales and modern systems](/notes/3.1.6/scales-of-production/)
