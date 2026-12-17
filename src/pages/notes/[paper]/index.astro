@@ -8,13 +8,45 @@ export function getStaticPaths() {
 }
 const { group } = Astro.props;
 const paper = paperName(group);
+const isPaperOne = group.id === 'technical';
+const description = isPaperOne
+  ? 'Revise AQA A-Level DT Paper 1 (7552/1). Study materials, manufacturing, CAD/CAM and finishes, then try a worked material utilisation question.'
+  : 'Revise AQA A-Level DT Paper 2 (7552/2). Study design theory, product analysis and commercial manufacture with a worked flat-pack furniture example.';
 const breadcrumbs = [{name:'A-levelDT',path:'/'},{name:'Revision notes',path:'/notes/'},{name:paper,path:paperPath(group)}];
 ---
-<Base title={`${paper} AQA A-Level Product Design 7552 Notes | A-levelDT`} description={`${paper} ${group.title.toLowerCase()} revision for AQA A-Level Product Design (7552). Browse specification topics and read available notes for each subtopic.`} breadcrumbs={breadcrumbs}>
+<Base title={`AQA A-Level DT ${paper} Revision | ${group.title}`} description={description} breadcrumbs={breadcrumbs}>
   <div class="paper-page"><nav class="crumb" aria-label="Breadcrumb"><a href="/">A-levelDT</a><span>›</span><a href="/notes/">Revision notes</a><span>›</span><span aria-current="page">{paper}</span></nav>
-    <header><span class="eyebrow">AQA A-LEVEL PRODUCT DESIGN · 7552</span><h1>{paper}: {group.title}</h1><p>{paper === 'Paper 1' ? 'Technical principles' : 'Designing and making principles'} organised by the official specification. Choose a topic to read its notes, then practise with flashcards and quizzes.</p></header>
-    <div class="topic-list">{group.topics.map(([code,title,subtopics]) => <section class="topic"><div><span>{code}</span>{hasTopicNotes(code) ? <h2><a href={`/notes/${code}/`}>{title}</a></h2> : <h2>{title}</h2>}<small>{subtopics.filter(name=>hasSubtopicNotes(code,name)).length} of {subtopics.length} subtopics with notes</small></div><ul>{subtopics.map(name => <li>{hasSubtopicNotes(code,name) ? <a href={subtopicPath(code,name)}>{name}</a> : <span>{name} · notes coming soon</span>}</li>)}</ul></section>)}</div>
-    <p class="source">Check the <a href={group.source}>official AQA specification</a> for the complete assessment requirements.</p>
+    <header><span class="eyebrow">AQA A-LEVEL PRODUCT DESIGN · 7552</span><h1>{paper} Revision: {group.title}</h1>
+      {isPaperOne ? (
+        <p>AQA Product Design 7552/1 is a 2 hour 30 minute exam worth 120 marks and 30% of the A-level. Expect short answers and extended responses on materials, processes, design communication and how products are made.</p>
+      ) : (
+        <p>AQA Product Design 7552/2 is a 1 hour 30 minute exam worth 80 marks and 20% of the A-level. Section A covers product analysis from a visual stimulus (30 marks). Section B covers commercial manufacture (50 marks).</p>
+      )}
+      <p class="paper-links"><a href="#topics">Browse topics</a> · <a href="#worked-example">Try a worked example</a> · <a href="/past-papers/">Find past papers</a></p></header>
+    <div class="topic-list" id="topics">{group.topics.map(([code,title,subtopics]) => <section class="topic"><div><span>{code}</span>{hasTopicNotes(code) ? <h2><a href={`/notes/${code}/`}>{title}</a></h2> : <h2>{title}</h2>}<small>{subtopics.filter(name=>hasSubtopicNotes(code,name)).length} of {subtopics.length} subtopics with notes</small></div><ul>{subtopics.map(name => <li>{hasSubtopicNotes(code,name) ? <a href={subtopicPath(code,name)}>{name}</a> : <span>{name} · notes coming soon</span>}</li>)}</ul></section>)}</div>
+    <section class="worked-example" id="worked-example">
+      {isPaperOne ? (
+        <>
+          <h2>Worked example: material utilisation</h2>
+          <p><strong>Question.</strong> A workshop cuts 18 rectangular blanks, each 180 mm × 120 mm, from a 600 mm × 1,200 mm sheet. What percentage of the sheet ends up in the blanks?</p>
+          <ol>
+            <li>The blanks use 18 × 180 × 120 = 388,800 mm².</li>
+            <li>The sheet area is 600 × 1,200 = 720,000 mm².</li>
+            <li>Material utilisation is 388,800 ÷ 720,000 × 100 = <strong>54%</strong>.</li>
+          </ol>
+          <p>Changing the cutting layout could fit more blanks on each sheet while allowing for the width of each cut. That reduces waste and lowers the material cost per blank. <a href="/notes/3.1.6/efficient-use-of-materials/">Revise efficient use of materials</a>.</p>
+        </>
+      ) : (
+        <>
+          <h2>Worked example: analysing a flat-pack bookcase</h2>
+          <p><strong>Question.</strong> Explain why a manufacturer might use cam locks and dowels in a flat-pack bookcase, then evaluate one drawback.</p>
+          <p>Dowels locate the panels. Turning the cam locks draws the panels together, so the customer can assemble the bookcase with a screwdriver. Shipping the panels flat reduces carton volume, which can let the retailer transport more units per delivery.</p>
+          <p>The holes need accurate positioning. If a hole is offset, panels may sit out of square or leave a visible gap. A drilling jig or CNC program improves repeatability, and a trial assembly checks whether the parts align. <a href="/notes/3.2.7/the-importance-of-accuracy/">Revise accuracy</a> and <a href="/notes/3.2.9/quality-control-qc/">quality control</a>.</p>
+        </>
+      )}
+    </section>
+    <p class="source">Check the <a href={group.source}>official AQA specification</a> and <a href="https://www.aqa.org.uk/subjects/design-and-technology/a-level/design-and-technology-7552/specification/specification-at-a-glance">assessment format</a> for the complete requirements.</p>
   </div>
 </Base>
-<style>.paper-page{padding:34px clamp(22px,6vw,90px) 90px;background:#fbf8f5}.crumb{display:flex;gap:10px;flex-wrap:wrap;color:#74647e;font-size:13px;margin-bottom:35px}.crumb a:hover,.source a{color:#63328b;text-decoration:underline}.paper-page header{max-width:900px;margin-bottom:40px}.paper-page h1{font-size:clamp(36px,5vw,65px);margin:12px 0}.paper-page header p{font-size:18px;color:#5f5269}.topic-list{display:grid;gap:18px}.topic{display:grid;grid-template-columns:minmax(200px,1fr) minmax(250px,1.5fr);gap:24px;border:1px solid #e7dcec;background:#fff;border-radius:14px;padding:26px}.topic>div>span{font-size:12px;font-weight:800;color:#8053a1}.topic h2{font-size:23px;margin:7px 0}.topic h2 a:hover,.topic li a:hover{color:#854eb0;text-decoration:underline}.topic small{color:#7c7083}.topic ul{margin:0;padding-left:20px;columns:2;column-gap:24px}.topic li{break-inside:avoid;margin-bottom:12px;line-height:1.4}.topic li a{font-weight:650}.topic li span{color:#877b8d}.source{margin-top:35px}@media(max-width:760px){.topic{display:block}.topic ul{columns:1;margin-top:18px}.topic{padding:20px}}</style>
+<style>.paper-page{padding:34px clamp(22px,6vw,90px) 90px;background:#fbf8f5}.crumb{display:flex;gap:10px;flex-wrap:wrap;color:#74647e;font-size:13px;margin-bottom:35px}.crumb a:hover,.source a{color:#63328b;text-decoration:underline}.paper-page header{max-width:900px;margin-bottom:40px}.paper-page h1{font-size:clamp(36px,5vw,65px);margin:12px 0}.paper-page header p{font-size:18px;color:#5f5269}.topic-list{display:grid;gap:18px}.topic{display:grid;grid-template-columns:minmax(200px,1fr) minmax(250px,1.5fr);gap:24px;border:1px solid #e7dcec;background:#fff;border-radius:14px;padding:26px}.topic>div>span{font-size:12px;font-weight:800;color:#8053a1}.topic h2{font-size:23px;margin:7px 0}.topic h2 a:hover,.topic li a:hover{color:#854eb0;text-decoration:underline}.topic small{color:#7c7083}.topic ul{margin:0;padding-left:20px;columns:2;column-gap:24px}.topic li{break-inside:avoid;margin-bottom:12px;line-height:1.4}.topic li a{font-weight:650}.topic li span{color:#877b8d}.source{margin-top:35px}@media(max-width:760px){.topic{display:block}.topic ul{columns:1;margin-top:18px}.topic{padding:20px}} .worked-example{max-width:900px;margin-top:34px;padding:clamp(18px,4vw,30px);border:1px solid #e7dcec;border-radius:14px;background:#fff;color:#5f5269}.worked-example h2{margin-top:0;color:#291743}.worked-example p,.worked-example li{line-height:1.65}.worked-example a,.paper-links a{text-decoration:underline;text-underline-offset:.2em;color:#63328b}
+</style>
