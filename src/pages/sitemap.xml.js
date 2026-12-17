@@ -8,7 +8,7 @@ export function GET({ site }) {
   const paths = new Set([
     '/', '/notes/', '/notes/paper-1/', '/notes/paper-2/',
     '/specification/', '/past-papers/', '/quiz/', '/flashcards/',
-    '/about/', '/search/', '/tracker/'
+    '/about/'
   ]);
 
   // Standalone revision articles have their own generated routes.
